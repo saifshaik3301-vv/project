@@ -1,1 +1,1 @@
-hey this is saif and I'm happy to tell that I build a energy-efficient neural architectural search for joint production status and predictive maintaience classification this project helps companies to maintain their production status and help to maintain the machines by operating with log data
+hey this is saif and I'm happy to tell that I build a energy-efficient neural architectural search for joint production status and predictive maintaience classification this project helps companies to maintain their production status and help to check the maintainence of machines
