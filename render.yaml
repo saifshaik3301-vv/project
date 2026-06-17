@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: energy-efficient-iiot
+    env: docker
+    plan: free
+    envVars:
+      - key: PORT
+        value: 8080
+      - key: SESSION_SECRET
+        generateValue: true
